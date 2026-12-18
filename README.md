@@ -1,23 +1,26 @@
 # Chicago Finance Jobs
 
-**133 open roles at 38 employers** · updated December 18, 2026
+**135 open roles at 38 employers** · updated December 18, 2026
 
 Every open finance role in Chicago: trading firms, investment banks, asset managers and real estate investors.
 
 Every row is read from the employer's own careers site, not a repost aggregator, and tagged by class year and the experience the posting asks for. This list is generated from [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs), a finance and law job board. ⭐ Star the repo to keep it handy.
 
-**Most openings right now:** IMC Trading (13), BMO Capital Markets (12), Akuna Capital (10), Houlihan Lokey (10), William Blair (9), Optiver (8), Capstone Partners (7), DRW (7)
+**Most openings right now:** IMC Trading (13), BMO Capital Markets (12), Akuna Capital (10), Houlihan Lokey (10), William Blair (9), Optiver (8), DRW (7), Transmarket Group (6)
 
 Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs).
 
 | Firm | Role | Location | Experience / class | Posted |
 |---|---|---|---|---|
-| [Piper Sandler](https://www.bellavego.com/firms/piper-sandler?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Equity Research Intern - Healthcare Biotechnology | Chicago | Intern | 2026-12-17 |
-| [Capstone Partners](https://www.bellavego.com/firms/capstone-partners?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Leveraged Finance Analyst | Chicago +more | 1+ yr | 2026-12-17 |
-| [Point72](https://www.bellavego.com/firms/point72?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Cubist Quantitative Researcher | Chicago | 0-2 yrs | 2026-12-17 |
-| [Point72](https://www.bellavego.com/firms/point72?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Quantitative Researcher - Systematic Credit | Chicago | 2+ yrs | 2026-12-17 |
+| [CIBC](https://www.bellavego.com/firms/cibc/2028-summer?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | 2028 Investment Banking Summer Analyst - Industrials (Chicago) | Chicago | 2028 Summer Intern | 2026-12-18 |
+| [Transmarket Group](https://www.bellavego.com/firms/transmarket-group?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Senior Corporate Bonds Trader | Chicago | 4+ yrs | 2026-12-18 |
+| [Transmarket Group](https://www.bellavego.com/firms/transmarket-group?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Senior Mortgage Trader | Chicago | 5+ yrs | 2026-12-18 |
+| [Point72](https://www.bellavego.com/firms/point72?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Cubist Quantitative Researcher | Chicago | 0-2 yrs | 2026-12-18 |
+| [Point72](https://www.bellavego.com/firms/point72?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Quantitative Researcher - Systematic Credit | Chicago | 2+ yrs | 2026-12-18 |
 | [DRW](https://www.bellavego.com/firms/drw?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Trader | Chicago | 0-2 yrs | 2026-12-17 |
 | [Northern Trust](https://www.bellavego.com/firms/northern-trust?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Consultant, Client Administration - Asset Management | Chicago | 0-2 yrs | 2026-12-17 |
+| [Piper Sandler](https://www.bellavego.com/firms/piper-sandler?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Equity Research Intern - Healthcare Biotechnology | Chicago | Intern | 2026-12-16 |
+| [Capstone Partners](https://www.bellavego.com/firms/capstone-partners?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Leveraged Finance Analyst | Chicago +more | 1+ yr | 2026-12-16 |
 | [Optiver](https://www.bellavego.com/firms/optiver?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Institutional Trader | Chicago | 2+ yrs | 2026-12-16 |
 | [Optiver](https://www.bellavego.com/firms/optiver?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Quantitative Researcher - SVT | Chicago | 4+ yrs | 2026-12-16 |
 | [DRW](https://www.bellavego.com/firms/drw?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Quantitative Trading Analyst Intern | Chicago | Intern | 2026-12-16 |
@@ -47,23 +50,23 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [Maven Securities](https://www.bellavego.com/firms/maven-securities?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Options Market Maker | Chicago | 0-2 yrs | 2026-12-14 |
 | [Maven Securities](https://www.bellavego.com/firms/maven-securities?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Trader - Index Rolls and Rates | Chicago | 2+ yrs | 2026-12-14 |
 | [Goldman Sachs](https://www.bellavego.com/firms/goldman-sachs/2027-summer?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | 2027 / Americas / Chicago / Investment Banking / Summer Associate | Chicago | 2027 Summer Intern | 2026-12-13 |
-| [Capstone Partners](https://www.bellavego.com/firms/capstone-partners?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Customer Experience Banker (Bilingual Spanish)- Chicago, IL (Brighton Park) | Chicago | 0-2 yrs | 2026-12-12 |
-| Golub Capital | Analyst (or Associate) - Direct Lending | Chicago +more | 1+ yr | 2026-12-11 |
+| [Capstone Partners](https://www.bellavego.com/firms/capstone-partners?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Customer Experience Banker (Bilingual Spanish)- Chicago, IL (Brighton Park) | Chicago | 0-2 yrs | 2026-12-11 |
+| [Houlihan Lokey](https://www.bellavego.com/firms/houlihan-lokey?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Investment Banking Associate / Financial Services | Chicago | 2+ yrs | 2026-12-11 |
 | [Akuna Capital](https://www.bellavego.com/firms/akuna-capital/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Junior Quantitative Researcher | Chicago | 2027 FT Grad | 2026-12-11 |
 | [Optiver](https://www.bellavego.com/firms/optiver?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Trader | Chicago | 5+ yrs | 2026-12-11 |
-| [Houlihan Lokey](https://www.bellavego.com/firms/houlihan-lokey?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Investment Banking Associate / Financial Services | Chicago | 2+ yrs | 2026-12-11 |
+| Golub Capital | Analyst (or Associate) - Direct Lending | Chicago +more | 1+ yr | 2026-12-11 |
 | Berkadia | Real Estate Analyst | Chicago | 1+ yr | 2026-12-11 |
-| [Piper Sandler](https://www.bellavego.com/firms/piper-sandler?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Equity Research Associate - Financial Services Group | Chicago | 2+ yrs | 2026-12-10 |
+| [Houlihan Lokey](https://www.bellavego.com/firms/houlihan-lokey?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Investment Banking Associate / Industrials | Chicago | 2+ yrs | 2026-12-10 |
+| [Houlihan Lokey](https://www.bellavego.com/firms/houlihan-lokey?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Investment Banking Vice President / Industrials | Chicago | 5+ yrs | 2026-12-10 |
+| [Houlihan Lokey](https://www.bellavego.com/firms/houlihan-lokey?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Investment Banking Associate / Consumer | Chicago | 2+ yrs | 2026-12-10 |
 | [Optiver](https://www.bellavego.com/firms/optiver/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | FutureFocus: Quants 2027 | Chicago | 2027 FT Grad | 2026-12-10 |
 | [Optiver](https://www.bellavego.com/firms/optiver/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | FutureFocus: Tech 2027 | Chicago | 2027 FT Grad | 2026-12-10 |
 | [Optiver](https://www.bellavego.com/firms/optiver/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Graduate Quantitative Researcher, PhD (2027 Start) | Chicago | 2027 FT Grad | 2026-12-10 |
 | [Optiver](https://www.bellavego.com/firms/optiver/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | QuantFocus: Performance Research (2027) | Chicago | 2027 FT Grad | 2026-12-10 |
 | [Optiver](https://www.bellavego.com/firms/optiver?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Quantitative Trader/Researcher - Systematic Options Trading | Chicago | 3+ yrs | 2026-12-10 |
 | [Goldman Sachs](https://www.bellavego.com/firms/goldman-sachs?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Investment Banking Associate / Industrials - Chicago | Chicago | 2+ yrs | 2026-12-10 |
-| [Houlihan Lokey](https://www.bellavego.com/firms/houlihan-lokey?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Investment Banking Associate / Industrials | Chicago | 2+ yrs | 2026-12-10 |
-| [Houlihan Lokey](https://www.bellavego.com/firms/houlihan-lokey?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Investment Banking Vice President / Industrials | Chicago | 5+ yrs | 2026-12-10 |
-| [Houlihan Lokey](https://www.bellavego.com/firms/houlihan-lokey?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Investment Banking Associate / Consumer | Chicago | 2+ yrs | 2026-12-10 |
 | DWS | Senior Portfolio Analyst - Listed Infrastructure | Chicago | 3+ yrs | 2026-12-10 |
+| [Piper Sandler](https://www.bellavego.com/firms/piper-sandler?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Equity Research Associate - Financial Services Group | Chicago | 2+ yrs | 2026-12-09 |
 | [Fifth Third](https://www.bellavego.com/firms/fifth-third?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | ABL Portfolio Management Executive Director | Chicago +more | 10+ yrs | 2026-12-09 |
 | [DRW](https://www.bellavego.com/firms/drw?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Quantitative Research Intern | Chicago | Intern | 2026-12-08 |
 | [Maven Securities](https://www.bellavego.com/firms/maven-securities?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Graduate Floor Trader 2027 | Chicago | 2027 FT Grad | 2026-12-08 |
@@ -75,15 +78,15 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Corporate Banking Analyst Summer 2028 - Chicago | Chicago | 2028 FT Grad | 2026-12-07 |
 | [BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Global Markets Corporate Banking Summer Analyst 2028 - Chicago | Chicago | 2028 Summer Intern | 2026-12-07 |
 | [Cushman & Wakefield](https://www.bellavego.com/firms/cushman-wakefield?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Senior Financial Analyst, Capital Markets (Multifamily) | Chicago | 3+ yrs | 2026-12-07 |
-| [Capstone Partners](https://www.bellavego.com/firms/capstone-partners?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Customer Experience Banker (Bilingual Polish)- Chicago, IL (West Addison) | Chicago | 0-2 yrs | 2026-12-05 |
-| [Capstone Partners](https://www.bellavego.com/firms/capstone-partners?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Financial Relationship Banker (Bilingual Spanish or Polish)- Chicago, IL (Garfield Ridge W | Chicago | 0-2 yrs | 2026-12-04 |
+| [Capstone Partners](https://www.bellavego.com/firms/capstone-partners?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Customer Experience Banker (Bilingual Polish)- Chicago, IL (West Addison) | Chicago | 0-2 yrs | 2026-12-04 |
 | [Gelber Group](https://www.bellavego.com/firms/gelber-group?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Infrastructure Internship (Part-Time School Year / 2027 Graduation) | Chicago | 2027 Summer Intern | 2026-12-04 |
-| [Piper Sandler](https://www.bellavego.com/firms/piper-sandler/2028-summer?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Campus Recruiting - 2028 Investment Banking Summer Analyst - Chicago, IL | Chicago | 2028 Summer Intern | 2026-12-02 |
+| [Capstone Partners](https://www.bellavego.com/firms/capstone-partners?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Financial Relationship Banker (Bilingual Spanish or Polish)- Chicago, IL (Garfield Ridge W | Chicago | 0-2 yrs | 2026-12-03 |
 | [Solomon Partners](https://www.bellavego.com/firms/solomon-partners/2028-summer?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | 2028 Investment Banking Summer Analyst Program - Chicago | Chicago | 2028 Summer Intern | 2026-12-02 |
 | [Maven Securities](https://www.bellavego.com/firms/maven-securities?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Senior Quantitative Researcher - Options Market Making | Chicago | 3+ yrs | 2026-12-02 |
 | [Moelis](https://www.bellavego.com/firms/moelis/2028-summer?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | 2028 Summer Analyst, Investment Banking - Chicago | Chicago | 2028 Summer Intern | 2026-12-02 |
 | [Fifth Third](https://www.bellavego.com/firms/fifth-third?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | CRE Commercial Senior Portfolio Manager | Chicago +more | 8+ yrs | 2026-12-02 |
 | [Citigroup](https://www.bellavego.com/firms/citigroup/2028-summer?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Banking - Investment Banking, Summer Analyst, Chicago - US, 2028 | Chicago Illinois United States | 2028 Summer Intern | 2026-12-02 |
+| [Piper Sandler](https://www.bellavego.com/firms/piper-sandler/2028-summer?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Campus Recruiting - 2028 Investment Banking Summer Analyst - Chicago, IL | Chicago | 2028 Summer Intern | 2026-12-01 |
 | [Guggenheim Securities](https://www.bellavego.com/firms/guggenheim-securities/2028-summer?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | 2028 Guggenheim Securities Investment Banking Summer Analyst - Chicago Industrials | Chicago | 2028 Summer Intern | 2026-12-01 |
 | [Guggenheim Securities](https://www.bellavego.com/firms/guggenheim-securities/2028-summer?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | 2028 Guggenheim Securities Investment Banking Summer Analyst - Chicago Technology & Servic | Chicago | 2028 Summer Intern | 2026-12-01 |
 | Hines | Senior Director - Asset Management | Chicago | 10+ yrs | 2026-12-01 |
@@ -108,14 +111,13 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 | [DRW](https://www.bellavego.com/firms/drw?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | US Equity Index Options Trader | Chicago | 0-2 yrs | 2026-11-23 |
 | [Barclays](https://www.bellavego.com/firms/barclays/2028-summer?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Banking Analyst Summer Internship Program 2028 Chicago - Investment Banking | Chicago | 2028 Summer Intern | 2026-11-23 |
 | [CIBC](https://www.bellavego.com/firms/cibc?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Commercial Real Estate - Asset Manager | Chicago +more | 8+ yrs | 2026-11-23 |
-| [Piper Sandler](https://www.bellavego.com/firms/piper-sandler?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Investment Banking Associate - Services & Industrials | Chicago | 2+ yrs | 2026-11-21 |
-| [Capstone Partners](https://www.bellavego.com/firms/capstone-partners?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Financial Relationship Banker (Bilingual Spanish)- Chicago, IL (53rd/Pulaski) | Chicago | 0-2 yrs | 2026-11-21 |
-| [Capstone Partners](https://www.bellavego.com/firms/capstone-partners?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Customer Experience Banker (Bilingual Spanish)- Chicago, IL (53rd/Pulaski) | Chicago | 0-2 yrs | 2026-11-21 |
-| [Capstone Partners](https://www.bellavego.com/firms/capstone-partners?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Customer Experience Banker (Bilingual Spanish)- Chicago, IL (53rd/Pulaski) | Chicago | 0-2 yrs | 2026-11-21 |
-| [Guggenheim Securities](https://www.bellavego.com/firms/guggenheim-securities?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Experienced Associate - Investment Banking, Commercial Services | Chicago | 2+ yrs | 2026-11-20 |
+| [Piper Sandler](https://www.bellavego.com/firms/piper-sandler?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Investment Banking Associate - Services & Industrials | Chicago | 2+ yrs | 2026-11-20 |
+| [Capstone Partners](https://www.bellavego.com/firms/capstone-partners?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Financial Relationship Banker (Bilingual Spanish)- Chicago, IL (53rd/Pulaski) | Chicago | 0-2 yrs | 2026-11-20 |
+| [Capstone Partners](https://www.bellavego.com/firms/capstone-partners?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Customer Experience Banker (Bilingual Spanish)- Chicago, IL (53rd/Pulaski) | Chicago | 0-2 yrs | 2026-11-20 |
 | [William Blair](https://www.bellavego.com/firms/william-blair?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Investment Banking Associate - Biotechnology | Chicago +more | 1+ yr | 2026-11-20 |
 | [William Blair](https://www.bellavego.com/firms/william-blair?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Investment Banking Associate - Industrial Growth Products (Energy/Energy Transition) | Chicago +more | 1+ yr | 2026-11-20 |
 | [William Blair](https://www.bellavego.com/firms/william-blair?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Research Associate - U.S. Growth & Core (Technology) | Chicago | 1+ yr | 2026-11-20 |
+| [Guggenheim Securities](https://www.bellavego.com/firms/guggenheim-securities?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Experienced Associate - Investment Banking, Commercial Services | Chicago | 2+ yrs | 2026-11-19 |
 | [Akuna Capital](https://www.bellavego.com/firms/akuna-capital/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Trading Sneak Peek Program: August 2027 | Chicago | 2027 FT Grad | 2026-11-19 |
 | [Akuna Capital](https://www.bellavego.com/firms/akuna-capital/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Trading Sneak Peek Program: January 2027 | Chicago | 2027 FT Grad | 2026-11-19 |
 | [Akuna Capital](https://www.bellavego.com/firms/akuna-capital/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | Trading Sneak Peek Program: May 2027 (Reaching Women+) | Chicago | 2027 FT Grad | 2026-11-19 |
