@@ -1,6 +1,6 @@
 # Chicago Finance Jobs
 
-**179 open roles at 63 employers** · updated December 22, 2026
+**179 open roles at 63 employers** · updated December 23, 2026
 
 Every open finance role in Chicago: trading firms, investment banks, asset managers and real estate investors.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** IMC Trading (18), BMO Capital Markets (13), Akuna Capital (11), William Blair (8), West Monroe (7), Optiver (7), Edgehog Trading (6), Transmarket Group (6)
 
-**37 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs).
+**35 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs).
 
 **Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs).
 
@@ -65,8 +65,8 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Junior Associate / Senior Analyst - Financial Institutions Group - Chicago, IL | Chicago | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) |
 | *Members only* | Real Estate Portfolio Reporting Analyst | Chicago | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) |
 | *Members only* | Asset Management Intern (Summer 6/7/2027 - 8/13/2027) | Chicago | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) |
-| *Members only* | Intern, Investing Strategy | Chicago | Intern | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) |
-| *Members only* | Associate, B2B SaaS & Tech Investments | Chicago | 2+ yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) |
+| Morgan Street Holdings (via Growth Equity Interview Guide) | Intern, Investing Strategy | Chicago | Intern | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/morgan-street-holdings-via-growth-equity-intern-investing-strategy-e63fc1b?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) |
+| Performant Capital (via Growth Equity Interview Guide) | Associate, B2B SaaS & Tech Investments | Chicago | 2+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/performant-capital-via-growth-equity-int-associate-b2b-saas-tech-investments-457e2af?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) |
 | Private Equity-Backed Multi-Unit Consumer and Wellness Retailer (via Charles Aris) | CEO | Chicago | 10+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/private-equity-backed-multi-unit-consume-ceo-792020a?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) |
 | Private Equity-Backed Medical Device Manufacturer (via Charles Aris) | Vice President, Corporate Development | Chicago | 5+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/private-equity-backed-medical-device-man-vice-president-corporate-development-caa9ece?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) |
 | [SDL Search Partners](https://www.bellavego.com/firms/sdl-search-partners?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) | VP, FP&A | Chicago | 12+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/sdl-search-partners-vp-fp-a-e395d5a?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs) |
