@@ -4,6 +4,8 @@ Finance roles in Chicago: trading firms, investment banks, asset managers and re
 
 **187 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-search).
 
+**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+
 Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (38)](#first-jobs-0-2-years-38) · [Internships and summer programs (63)](#internships-and-summer-programs-63) · [2-5 years (65)](#2-5-years-65) · [6+ years and senior titles (21)](#6-years-and-senior-titles-21) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
 **Closing in the next 7 days (11 jobs)**
@@ -22,9 +24,9 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (38
 - [2027 Summer Intern Equity Research (Buy Side) Chicago](https://www.bellavego.com/jobs/cibc-2027-summer-intern-equity-research-buy-side-chicago-a7beeb1?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-free) · CIBC · Chicago, IL · posted Dec 21
 - [Trader - Equities](https://www.bellavego.com/jobs/imc-trading-trader-equities-1ae5dd8?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-free) · IMC Trading · Chicago, IL +1 · posted Dec 21
 
-**Members can open 2 newer jobs now** (first jobs, 0-2 years: 1; 2-5 years: 1), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-2). 7-day trial, card needed, then $17 a month.
+**A free account opens 2 newer jobs now** (first jobs, 0-2 years: 1; 2-5 years: 1), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-2). Sign in with Google, no card.
 
-**Closest lists:** [Summer 2028 Finance Internships in Chicago](https://github.com/bellavego/summer-2028-finance-internships-chicago) · [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
+**Closest lists:** [Summer 2027 Finance Internships in Chicago](https://github.com/bellavego/summer-2027-finance-internships-chicago) · [Summer 2028 Finance Internships in Chicago](https://github.com/bellavego/summer-2028-finance-internships-chicago) · [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
 **190 open postings from 74 employers on our board** (189 different jobs; some are posted once per office).
 
@@ -253,12 +255,12 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## New in the last 3 days (2)
 
-These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.new-trial) with a Google account, no card.
 
 | Role | Location | Level | Link |
 |---|---|---|---|
-| Junior Quantitative Researcher | Chicago, IL | Class of 2027 | [Opens Dec 31](https://www.bellavego.com/internships/2027-full-time/hedge-funds?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=f1e0435&utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.locked-trial) |
-| Senior Research Analyst - Non-Investment Grade Credit | Chicago, IL | 5+ yrs | [Opens Jan 1](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=0c10212&utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.locked-trial) |
+| Junior Quantitative Researcher | Chicago, IL | Class of 2027 | [Opens Dec 31](https://www.bellavego.com/internships/2027-full-time/hedge-funds?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=f1e0435&utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.locked-trial) |
+| Senior Research Analyst - Non-Investment Grade Credit | Chicago, IL | 5+ yrs | [Opens Jan 1](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=0c10212&utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.locked-trial) |
 
 ## How to read this list
 
@@ -272,7 +274,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.answers).
 
-Membership adds the newest roles and up to two emails a day with roles that fit you: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.trial) with a Google account, no card.
 
 ## Related lists
 
