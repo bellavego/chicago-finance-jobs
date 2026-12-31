@@ -2,11 +2,9 @@
 
 Finance roles in Chicago: trading firms, investment banks, asset managers and real estate investors.
 
-**184 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-search).
+**184 jobs free to read in full.** Updated December 31, 2026, once a day. Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (39)](#first-jobs-0-2-years-39) · [Internships and summer programs (62)](#internships-and-summer-programs-62) · [2-5 years (61)](#2-5-years-61) · [6+ years and senior titles (22)](#6-years-and-senior-titles-22) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
+**A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-account). 1 on this list is that new today: [see the title](#new-in-the-last-3-days-1).
 
 **Closing in the next 7 days (10 jobs)**
 
@@ -14,6 +12,8 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (39
 - **Jan 3** · [2028 Investment Banking Summer Analyst, Equity Capital Markets](https://www.bellavego.com/jobs/william-blair-2028-investment-banking-summer-analyst-equity-capital-markets-5537d79?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-closing) · William Blair · Chicago, IL +1 · [2 more at William Blair](https://www.bellavego.com/firms/william-blair/2028-summer?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.closing-more)
 - **Jan 3** · [Indiana (Chicago) Summer 2028 Internship - Investment Banking](https://www.bellavego.com/jobs/bmo-capital-markets-indiana-chicago-summer-2028-internship-investment-banking-031b354?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-closing) · BMO Capital Markets · Chicago, IL · [5 more at BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.closing-more)
 - [More closing dates](#more-closing-dates)
+
+Jump to: [First jobs, 0-2 years (39)](#first-jobs-0-2-years-39) · [Internships and summer programs (62)](#internships-and-summer-programs-62) · [2-5 years (61)](#2-5-years-61) · [6+ years and senior titles (22)](#6-years-and-senior-titles-22) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Newest free jobs**
 
@@ -23,15 +23,13 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (39
 - [Commodity Options Trader](https://www.bellavego.com/jobs/edgehog-trading-commodity-options-trader-7b527c4?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-free) · Edgehog Trading · Chicago, IL · posted Dec 22
 - [2027 Summer Intern Equity Research (Buy Side) Chicago](https://www.bellavego.com/jobs/cibc-2027-summer-intern-equity-research-buy-side-chicago-a7beeb1?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-free) · CIBC · Chicago, IL · posted Dec 21
 
-**A free account opens 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-1). Sign in with Google, no card.
-
 **Closest lists:** [Summer 2027 Finance Internships in Chicago](https://github.com/bellavego/summer-2027-finance-internships-chicago) · [Summer 2028 Finance Internships in Chicago](https://github.com/bellavego/summer-2028-finance-internships-chicago) · [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
 **186 open postings from 74 employers on our board** (185 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** IMC Trading (18), BMO Capital Markets (12), Akuna Capital (10), William Blair (9), West Monroe (7), Edgehog Trading (6). 133 postings state pay and 20 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/chicago-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/chicago-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -288,4 +286,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/chicago-finance-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/chicago-finance-jobs/issues/new).
