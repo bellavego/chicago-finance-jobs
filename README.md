@@ -2,7 +2,7 @@
 
 Finance roles in Chicago: trading firms, investment banks, asset managers and real estate investors.
 
-**214 jobs free to read.** Updated January 1, 2027, once a day. [Search and filter](https://www.bellavego.com/finance/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-search).
+**213 jobs free to read.** Updated January 1, 2027, once a day. [Search and filter](https://www.bellavego.com/finance/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 15 newest roles here now ([titles](#new-in-the-last-3-days-15)).
 
@@ -22,7 +22,7 @@ Finance roles in Chicago: trading firms, investment banks, asset managers and re
 - **Jan 8** · [Intern - Investments](https://www.bellavego.com/jobs/teachers-retirement-system-of-illinois-intern-investments-717a149?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-closing) · Teachers' Retirement System of Illinois · Chicago, IL · Summer 2027 · $33K-$62K yearly rate · [1 more at Teachers' Retirement System of Illinois](https://www.bellavego.com/firms/teachers-retirement-system-of-illinois?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.closing-more)
 - [More closing dates](#more-closing-dates)
 
-Jump to: [First jobs, 0-2 years (44)](#first-jobs-0-2-years-44) · [Internships and summer programs (64)](#internships-and-summer-programs-64) · [2-5 years (74)](#2-5-years-74) · [6+ years and senior titles (32)](#6-years-and-senior-titles-32) · [New in the last 3 days (15)](#new-in-the-last-3-days-15)
+Jump to: [First jobs, 0-2 years (44)](#first-jobs-0-2-years-44) · [Internships and summer programs (63)](#internships-and-summer-programs-63) · [2-5 years (74)](#2-5-years-74) · [6+ years and senior titles (32)](#6-years-and-senior-titles-32) · [New in the last 3 days (15)](#new-in-the-last-3-days-15)
 
 **Closest lists:** [Summer 2027 Finance Internships in Chicago](https://github.com/bellavego/summer-2027-finance-internships-chicago) · [Summer 2028 Finance Internships in Chicago](https://github.com/bellavego/summer-2028-finance-internships-chicago) · [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
@@ -85,7 +85,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Transmarket Group](https://www.bellavego.com/firms/transmarket-group?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.firm) | [Junior Quantitative Trader](https://www.bellavego.com/jobs/transmarket-group-junior-quantitative-trader-dfe1b94?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.role) | Chicago, IL | Class of 2027 |  | Jun 3 | [Apply](https://www.bellavego.com/jobs/transmarket-group-junior-quantitative-trader-dfe1b94?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.apply) |
 | RCP Advisors | [Analyst, Investing Strategy](https://www.bellavego.com/jobs/rcp-advisors-via-growth-equity-interview-analyst-investing-strategy-d344c89?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.role) | Chicago, IL | None required |  | Dec 27 | [Apply](https://www.bellavego.com/jobs/rcp-advisors-via-growth-equity-interview-analyst-investing-strategy-d344c89?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.apply) |
 
-## Internships and summer programs (64)
+## Internships and summer programs (63)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
@@ -152,7 +152,6 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Transmarket Group](https://www.bellavego.com/firms/transmarket-group?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.firm) | [Algorithmic Trader Intern](https://www.bellavego.com/jobs/transmarket-group-algorithmic-trader-intern-4d42a20?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.role) | Chicago, IL | Internship |  | Aug 3 | [Apply](https://www.bellavego.com/jobs/transmarket-group-algorithmic-trader-intern-4d42a20?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.apply) |
 | [Trillium Trading](https://www.bellavego.com/firms/trillium-trading/2027-summer?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.firm) | [Summer 2027 Discretionary Trading Internship](https://www.bellavego.com/jobs/trillium-trading-summer-2027-discretionary-trading-internship-c03440c?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.role) | Chicago, IL | Summer 2027 | $52K | Mar 31 | [Apply](https://www.bellavego.com/jobs/trillium-trading-summer-2027-discretionary-trading-internship-c03440c?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.apply) |
 | Morgan Street Holdings | [Intern, Investing Strategy](https://www.bellavego.com/jobs/morgan-street-holdings-via-growth-equity-intern-investing-strategy-e63fc1b?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.role) | Chicago, IL | Internship |  | Dec 20 | [Apply](https://www.bellavego.com/jobs/morgan-street-holdings-via-growth-equity-intern-investing-strategy-e63fc1b?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.apply) |
-| Gray Capital Investors | [Intern, Investment Analyst](https://www.bellavego.com/jobs/gray-capital-investors-via-growth-equity-intern-investment-analyst-97ae3f9?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.role) | Chicago, IL | Internship |  | Nov 22 | [Apply](https://www.bellavego.com/jobs/gray-capital-investors-via-growth-equity-intern-investment-analyst-97ae3f9?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.apply) |
 
 ## 2-5 years (74)
 
@@ -294,7 +293,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 
 ## This list in numbers
 
-**230 open postings from 86 employers on our board** (229 different jobs; some are posted once per office).
+**229 open postings from 85 employers on our board** (228 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** IMC Trading (18), BMO Capital Markets (12), JPMorgan Chase (9), William Blair (9), West Monroe (7), Akuna Capital (6). 157 postings state pay and 19 state a closing date.
 
