@@ -2,7 +2,7 @@
 
 Finance roles in Chicago: trading firms, investment banks, asset managers and real estate investors.
 
-**214 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-search).
+**214 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 4 newest roles here now ([titles](#new-in-the-last-3-days-4)).
 
@@ -25,12 +25,6 @@ Jump to: [First jobs, 0-2 years (43)](#first-jobs-0-2-years-43) · [Internships 
 - [Investment Banking Senior Analyst / Consumer](https://www.bellavego.com/jobs/houlihan-lokey-investment-banking-senior-analyst-consumer-cb41163?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-free) · Houlihan Lokey · Chicago, IL · 2+ yrs · $120K-$130K a year · posted Dec 23
 
 **Closest lists:** [Summer 2027 Finance Internships in Chicago](https://github.com/bellavego/summer-2027-finance-internships-chicago) · [Summer 2028 Finance Internships in Chicago](https://github.com/bellavego/summer-2028-finance-internships-chicago) · [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
-
-**219 open postings from 84 employers on our board** (218 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** IMC Trading (18), BMO Capital Markets (12), Akuna Capital (10), JPMorgan Chase (9), William Blair (9), West Monroe (7). 151 postings state pay and 19 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/chicago-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -286,6 +280,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 | AWM, Ayco Workplace Advisory Solutions, Relationship Manager, Vice President | Chicago, IL | 5+ yrs (est.) | [Opens Jan 3](https://www.bellavego.com/finance/experienced/wealth-management?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=da83c51&utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.locked-trial) |
 | Senior Research Analyst - Non-Investment Grade Credit | Chicago, IL | 5+ yrs | [Opens Jan 1](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=0c10212&utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.locked-trial) |
 | VP Trust Officer (Estate Settlement) | Chicago, IL | 10+ yrs | [Opens Jan 2](https://www.bellavego.com/finance/experienced/wealth-management?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=861a38c&utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.locked-trial) |
+
+## This list in numbers
+
+**219 open postings from 84 employers on our board** (218 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** IMC Trading (18), BMO Capital Markets (12), Akuna Capital (10), JPMorgan Chase (9), William Blair (9), West Monroe (7). 151 postings state pay and 19 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/chicago-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
