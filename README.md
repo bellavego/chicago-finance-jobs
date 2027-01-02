@@ -1,10 +1,16 @@
 # Chicago Finance Jobs
 
+**As of January 2, 2027, 217 finance jobs and internships in Chicago are open and free to read here, at 87 employers, including IMC Trading (18), William Blair (9), Houlihan Lokey (8), JPMorgan Chase (8) and West Monroe (7).** **6 of them close by January 9**, first at William Blair on January 3; the tables also hold 2 jobs past their closing date and 6 programs for students of one named college.
+
+**Closes tomorrow, January 3:** [2028 Investment Banking Summer Analyst, Equity Capital Markets](https://www.bellavego.com/jobs/william-blair-2028-investment-banking-summer-analyst-equity-capital-markets-5537d79?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-tomorrow) at William Blair.
+
 Finance roles in Chicago: trading firms, investment banks, asset managers and real estate investors.
 
-**225 jobs free to read.** Updated January 2, 2027, once a day. [Search and filter](https://www.bellavego.com/finance/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-search).
+Updated once a day. [Search and filter](https://www.bellavego.com/finance/chicago?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 12 newest roles here now ([titles](#new-in-the-last-3-days-12)).
+
+**In college?** Class of 2029: [summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships-chicago). Class of 2028: [summer 2027 internships](https://github.com/bellavego/summer-2027-finance-internships-chicago). Class of 2027: [first jobs](https://github.com/bellavego/finance-new-grad-2027).
 
 **Posted since Dec 23: 19 jobs**
 
@@ -13,8 +19,6 @@ Finance roles in Chicago: trading firms, investment banks, asset managers and re
 - [Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks](https://www.bellavego.com/jobs/bmo-capital-markets-governance-and-controls-analyst-summer-2027-co-op-internship-10-weeks-1795e45?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-free) · BMO Capital Markets · Chicago, IL · Summer 2027 · $45K-$95K yearly rate · posted Dec 30
 - [Portfolio Analyst, Public Real Estate Securities](https://www.bellavego.com/jobs/heitman-portfolio-analyst-public-real-estate-securities-204ce9c?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-free) · Heitman · Chicago, IL · 2+ yrs · $85K-$100K a year · posted Dec 23
 - [Senior Research Analyst - Non-Investment Grade Credit](https://www.bellavego.com/jobs/neuberger-berman-senior-research-analyst-non-investment-grade-credit-0c10212?utm_source=github&utm_medium=list&utm_campaign=chicago-finance-jobs&utm_content=chicago-finance-jobs.top-free) · Neuberger Berman · Chicago, IL · 5+ yrs · $175K-$225K a year · posted Dec 29
-
-**In college?** Class of 2029: [summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships-chicago). Class of 2028: [summer 2027 internships](https://github.com/bellavego/summer-2027-finance-internships-chicago). Class of 2027: [first jobs](https://github.com/bellavego/finance-new-grad-2027).
 
 **Closing in the next 7 days (6 jobs)**
 
